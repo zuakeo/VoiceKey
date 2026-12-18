@@ -1,3 +1,6 @@
+> ⚠️ **本仓库已停止更新并归档**，后续开发合并到 [zuakeo/voicekey-inknote](https://github.com/zuakeo/voicekey-inknote)。
+> 新仓库包含 VoiceKey + InkNote + 电脑端服务的完整代码与最新更新，请看那边。
+
 # VoiceKey · 按住物理键说话，电脑上直接出字
 
 把 Android 设备上一个**闲置的物理按键**改造成全局语音输入键：按住说话，松开后文字自动出现在**电脑**当前光标处。不弹窗、不亮屏、不换输入法。
